@@ -7,9 +7,9 @@ The methodology framework, from city selection and data download (A) to data enr
 
 # Using the dataset
 
-Download the tabular portion (.csv) of the dataset from our [data repository](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/data).
+Download the tabular portion (`.csv`) of the dataset from our [data repository](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/data).
 
-For the image files (.jpeg), you can run our code to download all, or a subset of them, from Mapillary and KartaView:
+For the image files (`.jpeg`), you can run our code to download all, or a subset of them, from Mapillary and KartaView:
 * code: [code/download_imgs](https://github.com/ualsg/global-streetscapes/tree/main/code/download_imgs)
 * wiki: [2 - Download images](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images)
 
@@ -17,15 +17,15 @@ For the image files (.jpeg), you can run our code to download all, or a subset o
 # Reproducing, expanding, or updating the dataset
 
 To reproduce, expand, or update the dataset, it would involve the following processes:
-1. Download raw metadata (.csv) from Mapillary/KartaView 
-    * code: [code/raw_download](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download)
-    * wiki: [1 - Download raw data](https://github.com/ualsg/global-streetscapes/wiki/1-Download-raw-data)
-2. Download image files (.jpeg) from Mapillary/KartaView
-    * code: [code/download_imgs](https://github.com/ualsg/global-streetscapes/tree/main/code/download_imgs)
-    * wiki: [2 - Download images](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images)
+1. Download raw metadata (`.csv`) from Mapillary/KartaView 
+    * Code: [code/raw_download](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download)
+    * Wiki: [1 - Download raw data](https://github.com/ualsg/global-streetscapes/wiki/1-Download-raw-data)
+2. Download image files (`.jpeg`) from Mapillary/KartaView
+    * Code: [code/download_imgs](https://github.com/ualsg/global-streetscapes/tree/main/code/download_imgs)
+    * Wiki: [2 - Download images](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images)
 3. Enrich metadata with additional geospatial and temporal information
-    * code: [code/enrichment](https://github.com/ualsg/global-streetscapes/tree/main/code/enrichment)
-    * wiki: [3 - Data enrichment](https://github.com/ualsg/global-streetscapes/wiki/3-Data-enrichment)
+    * Code: [code/enrichment](https://github.com/ualsg/global-streetscapes/tree/main/code/enrichment)
+    * Wiki: [3 - Data enrichment](https://github.com/ualsg/global-streetscapes/wiki/3-Data-enrichment)
 4. Run computer vision models with images to produce contextual, perception, instance segmentation, and place labels
-    * code: [code/model_training](https://github.com/ualsg/global-streetscapes/tree/main/code/model_training)
-    * wiki: [4 - Model training](https://github.com/ualsg/global-streetscapes/wiki/4-Model-training)
+    * Code: [code/model_training](https://github.com/ualsg/global-streetscapes/tree/main/code/model_training)
+    * Wiki: [4 - Model training](https://github.com/ualsg/global-streetscapes/wiki/4-Model-training)
