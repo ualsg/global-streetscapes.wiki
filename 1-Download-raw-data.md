@@ -81,7 +81,7 @@ As an example, we downloaded raw metadata for Singapore and Stuttgart in two dif
 * reproduce = False, start_date = '2024-04-01', end_date = None
 * reproduce = True, start_date = None, end_date = '2024-04-01'
 
-The sample output is stored in [`code/raw_download/sample_output/reproduce_false`](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download/sample_output/reproduce_false) and [`code/raw_download/sample_output/reproduce_true`](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download/sample_output/reproduce_false) respectively.
+The sample output is stored in [`code/raw_download/sample_output/reproduce_false`](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download/sample_output/reproduce_false) and [`code/raw_download/sample_output/reproduce_true`](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download/sample_output/reproduce_true) respectively.
 
 Follow [`code/raw_download/visualise_output.ipynb`](https://github.com/ualsg/global-streetscapes/blob/main/code/raw_download/visualise_output.ipynb) to map the sample output and merge data.
 
