@@ -64,7 +64,7 @@ We sampled 50 images from [`code/raw_download/sample_output/points.csv`](https:/
 These 50 images will also be used as input to demonstrate the subsequent CV (computer vision) processing:
 * [4a - Context classification](https://github.com/ualsg/global-streetscapes/wiki/4a-Context-classification)
 * [4b - Human perception](https://github.com/ualsg/global-streetscapes/wiki/4b-Human-perception)
-* [4c - Semantic segmentation](https://github.com/ualsg/global-streetscapes/wiki/4c-Semantic-segmentation)
+* [4c - Instance segmentation](https://github.com/ualsg/global-streetscapes/wiki/4c-Instance-segmentation)
 * [4d - Places365](https://github.com/ualsg/global-streetscapes/wiki/4d-Places365)
 
 ### To download the entire dataset
