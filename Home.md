@@ -10,8 +10,8 @@ The methodology framework, from city selection and data download (A) to data enr
 Download the tabular portion (`.csv`) of the dataset from our [data repository](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/data).
 
 For the image files (`.jpeg`), you can run our code to download all, or a subset of them, from Mapillary and KartaView:
-* code: [code/download_imgs](https://github.com/ualsg/global-streetscapes/tree/main/code/download_imgs)
-* wiki: [2 - Download images](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images)
+* Code: [code/download_imgs](https://github.com/ualsg/global-streetscapes/tree/main/code/download_imgs)
+* Wiki: [2 - Download images](https://github.com/ualsg/global-streetscapes/wiki/2-Download-images)
 
 
 # Reproducing, expanding, or updating the dataset
