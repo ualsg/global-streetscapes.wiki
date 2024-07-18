@@ -67,7 +67,7 @@ These 50 images will also be used as input to demonstrate the subsequent CV (com
 * [4c - Instance segmentation](https://github.com/ualsg/global-streetscapes/wiki/4c-Instance-segmentation)
 * [4d - Places365](https://github.com/ualsg/global-streetscapes/wiki/4d-Places365)
 
-### To download the entire dataset
+### To download image files for the entire dataset
 
 Use any of the `csv` files provided in our [dataset](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/data) as input.
 
@@ -82,7 +82,7 @@ python3 download_jpegs.py
 
 The whole download might take days to complete.
 
-### Download a subset of data
+### Download image files for a subset of data
 
 You may be interested in downloading the imagery for just a subset of the dataset you need.
 
