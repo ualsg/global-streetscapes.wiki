@@ -73,7 +73,7 @@ Use any of the `csv` files provided in our [dataset](https://huggingface.co/data
 
 Modify the adjustable variables to suit your needs.
 
-Ensure there is around 10 TB of available space since all imagery would take up at least 9.5 TB.
+Ensure there is more than 6 TB of available space since all imagery would take up at least 6 TB.
 
 Run
 ```
