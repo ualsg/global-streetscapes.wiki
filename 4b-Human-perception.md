@@ -1,4 +1,4 @@
-Getting human perception scores from street-level imagery.The perception categorries are safety, lively, beautiful, wealthy, boring and depressing.
+Getting human perception scores from street-level imagery. The perception categorries are safety, lively, beautiful, wealthy, boring and depressing.
 
 The scores are in scale of 0-10.
 
