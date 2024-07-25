@@ -16,6 +16,8 @@ Download train and test data [here](https://huggingface.co/datasets/NUS-UAL/glob
 
 To train the model and replicate the results from the paper, adjust the root-path in the `config.yaml` to point at the directory where the `manual_labels` directory lies, in which `train`, `test`, and `img` folders are expected to exist.
 
+Please also make sure you have a [wandb](https://wandb.ai/site) account and have created a team which is set as the default location for storing runs. After that, run `wandb login` in your terminal.  
+
 ### To run the CV-calculations all scenarios can be run with
 
 ```
