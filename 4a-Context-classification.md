@@ -1,39 +1,3 @@
-Please download the folder [`code/model_training/context`](https://github.com/ualsg/global-streetscapes/tree/main/code/model_training/context).
-
-This repo trains classification models based on the contextual labels in [`manual_labels/*`](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/manual_labels).
-
-```
-python -m virtualenv .venv
-pip install -r requirements-cv-linux.txt
-```
-
-Adjust parameters in the `config.yaml` and run `python train_and_test.py`
-
-
-## Training
-
-Download train and test data [here](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/manual_labels).
-
-To train the model and replicate the results from the paper, adjust the root-path in the `config.yaml` to point at the directory where the `manual_labels` directory lies, in which `train`, `test`, and `img` folders are expected to exist.
-
-Please also make sure you have a [wandb](https://wandb.ai/site) account and have created a team which is set as the default location for storing runs. After that, run `wandb login` in your terminal.  
-
-### To run the CV-calculations all scenarios can be run with
-
-```
-chmod +x cv.multiruns.sh
-bash cv_multiruns.sh
-```
-
-### To run the training configurations
-
-```
-chmod +x run_combinations.sh
-bash run_combinations
-```
-
-All trained models, their performance metrics and confusion matrix plots are stored [here](https://huggingface.co/pihalf/gss-models/tree/main). 
-
 ## Inference
 
 The script `inference.py` classifies each image for the following eight contextual attributes: 
@@ -45,6 +9,8 @@ The script `inference.py` classifies each image for the following eight contextu
 * quality (good, slightly poor, very poor)
 * presence of glare (yes, no)
 * presence of reflection (yes, no)
+
+Set up environment with [`requirements-cv-linux.txt`](https://github.com/ualsg/global-streetscapes/blob/main/requirements-cv-linux.txt).
 
 **Input**
 
@@ -87,3 +53,32 @@ Run:
 ```
 python3 inference.py
 ```
+
+## Training
+
+This section trains classification models based on the contextual labels in [`manual_labels/*`](https://huggingface.co/datasets/NUS-UAL/global-streetscapes/tree/main/manual_labels).
+
+Download labels from the above link. Unzip all images into `img/` folder.
+
+Adjust `ROOT_PATH` in `config.yaml` to point at the directory of `manual_labels`, in which `train/`, `test/`, and `img/` folders are expected to exist.
+
+Please also make sure you have a [wandb](https://wandb.ai/site) account and have created a team which is set as the default location for storing runs. After that, run `wandb login` in your terminal.
+
+### To run the CV-calculations all scenarios can be run with
+
+```
+chmod +x cv.multiruns.sh
+bash cv_multiruns.sh
+```
+
+### To run the training configurations
+
+```
+chmod +x run_combinations.sh
+bash run_combinations
+```
+
+All trained models, their performance metrics and confusion matrix plots are stored [here](https://huggingface.co/pihalf/gss-models/tree/main). 
+
+### To run other configurations
+Adjust parameters in `config.yaml` and run `python train_and_test.py`
