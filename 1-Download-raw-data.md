@@ -1,5 +1,7 @@
 Please download the folder [`code/raw_download`](https://github.com/ualsg/global-streetscapes/tree/main/code/raw_download).
 
+Set up environment with [`requirements-non_cv.txt`](https://github.com/ualsg/global-streetscapes/blob/main/requirements-non_cv.txt).
+
 An access token is required to download data from Mapillary. You can register one for free from Mapillary.
 Update your mapillary token in the following files:
 * `code/raw_download/raw_download.py`
