@@ -29,3 +29,22 @@ To reproduce, expand, or update the dataset, it would involve the following proc
 4. Run computer vision models with images to produce contextual, perception, instance segmentation, and place labels
     * Code: [code/model_training](https://github.com/ualsg/global-streetscapes/tree/main/code/model_training)
     * Wiki: [4 - Model training](https://github.com/ualsg/global-streetscapes/wiki/4-Model-training)
+
+# Requirements
+
+To install requirements for CV (computer vision) related tasks (i.e. `code/model_training`):
+
+Install Python 3.10.14
+
+```
+pip install -r requirements-cv-linux.txt
+```
+Note that some packages might require Linux system.
+
+To install requirements for non-CV related tasks (i.e. `code/raw_download`, `code/download_imgs`, `code/enrichment`):
+
+Install Python 3.10.1
+
+```
+pip install -r requirements-non_cv.txt
+```
