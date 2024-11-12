@@ -24,7 +24,14 @@ python3 inference.py
 ```
 
 ### To run inference for other images
-Modify `out_Folder` and `in_Path` (path to your input CSV) in `inference.py` to suit your needs, then run
+
+Modify `inference.py`:
+
+1. Modify `out_Folder` to the directory you wish to store the output CSVs
+2. Modify `in_Path` to the path of your input CSV
+
+Run:
+
 ```
 python3 inference.py
 ```
